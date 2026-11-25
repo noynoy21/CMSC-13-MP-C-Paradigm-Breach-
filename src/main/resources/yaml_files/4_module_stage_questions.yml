@@ -104,6 +104,8 @@
 
 - id: "q-00083"
   prompt: |
+    Determine the output of the code snippet below.
+
     public class Main {
         public static void main(String[] args) {
             int x = 5;
@@ -122,6 +124,8 @@
 
 - id: "q-00084"
   prompt: |
+    Determine the output of the code snippet below.
+
     public class Main {
         public static void main(String[] args) {
             int[] nums = {2, 4, 6, 8};
@@ -141,6 +145,8 @@
 
 - id: "q-00085"
   prompt: |
+    Determine the output of the code snippet below.
+
     public class Main {
         static int calculate(int x) {
             x = x * 2;
@@ -163,6 +169,8 @@
 
 - id: "q-00086"
   prompt: |
+    Determine the output of the code snippet below.
+
     import java.util.Arrays;
 
     public class Main {
@@ -186,6 +194,8 @@
 
 - id: "q-00087"
   prompt: |
+    Determine the output of the code snippet below.
+
     public class Main {
         public static void main(String[] args) {
             String word = "code";
@@ -203,6 +213,8 @@
 
 - id: "q-00088"
   prompt: |
+    Determine the output of the code snippet below.
+
     public class Main {
         static void show(int x) {
             System.out.print("int");
@@ -227,6 +239,8 @@
 
 - id: "q-00089"
   prompt: |
+    Determine the output of the code snippet below.
+    
     public class Main {
         public static void main(String[] args) {
             int x = 0;

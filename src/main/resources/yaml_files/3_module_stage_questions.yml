@@ -104,6 +104,8 @@
 
 - id: "q-00054"
   prompt: |
+    Determine the output of the code snippet below.
+
     object Main {
       def main(args: Array[String]): Unit = {
         val nums = List(1, 2, 3, 4)
@@ -121,6 +123,8 @@
 
 - id: "q-00055"
   prompt: |
+    Determine the output of the code snippet below.
+
     object Main {
       def main(args: Array[String]): Unit = {
         var x = 10
@@ -139,6 +143,8 @@
 
 - id: "q-00056"
   prompt: |
+    Determine the output of the code snippet below.
+
     object Main {
       def main(args: Array[String]): Unit = {
         def calculate(x: Int): Int = x * 2
@@ -158,6 +164,8 @@
 
 - id: "q-00057"
   prompt: |
+    Determine the output of the code snippet below.
+
     object Main {
       def main(args: Array[String]): Unit = {
         val result = (1 to 4).filter(_ % 2 == 0).sum
@@ -173,6 +181,8 @@
 
 - id: "q-00058"
   prompt: |
+    Determine the output of the code snippet below.
+
     object Main {
       def main(args: Array[String]): Unit = {
         val person = ("Mia", 20)
@@ -188,6 +198,8 @@
 
 - id: "q-00059"
   prompt: |
+    Determine the output of the code snippet below.
+
     object Main {
       def main(args: Array[String]): Unit = {
         val nums = List(1, 2, 3, 4)
@@ -205,6 +217,8 @@
 
 - id: "q-00060"
   prompt: |
+    Determine the output of the code snippet below.
+    
     object Main {
       def main(args: Array[String]): Unit = {
         val n = 2

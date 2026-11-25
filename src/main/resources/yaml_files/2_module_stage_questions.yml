@@ -104,7 +104,8 @@
 
 - id: "q-00022"
   prompt: |
-    
+    Determine the output of the code snippet below.
+
     #include <stdio.h>
 
     void show(int n) {
@@ -126,7 +127,8 @@
 
 - id: "q-00023"
   prompt: |
-    
+    Determine the output of the code snippet below.
+  
     #include <stdio.h>
 
     int main() {
@@ -146,7 +148,8 @@
 
 - id: "q-00024"
   prompt: |
-    
+    Determine the output of the code snippet below.
+
     #include <stdio.h>
 
     int main() {
@@ -163,7 +166,8 @@
 
 - id: "q-00025"
   prompt: |
-    
+    Determine the output of the code snippet below.
+
     #include <stdio.h>
 
     int main() {
@@ -183,7 +187,8 @@
 
 - id: "q-00026"
   prompt: |
-    
+    Determine the output of the code snippet below.
+
     #include <stdio.h>
 
     int main() {
@@ -201,7 +206,8 @@
 
 - id: "q-00027"
   prompt: |
-    
+    Determine the output of the code snippet below.
+
     #include <stdio.h>
 
     int calculate(int x) {
@@ -224,6 +230,7 @@
 
 - id: "q-00028"
   prompt: |
+    Determine the output of the code snippet below.
     
     #include <stdio.h>
 
