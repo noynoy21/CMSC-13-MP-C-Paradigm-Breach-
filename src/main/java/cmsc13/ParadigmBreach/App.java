@@ -25,6 +25,13 @@ public class App extends Application {
 
         SceneManager.init(primaryStage);
         AudioManager.init();
+
+        primaryStage.getIcons().add(
+            new javafx.scene.image.Image(
+                App.class.getResourceAsStream("/images/app_icon.png")
+            )
+        );
+
         primaryStage.setOnCloseRequest(event -> {
             TerminalController terminalController = SceneManager.get().getSingleController(Screen.TERMINAL);
             if (terminalController != null) {
